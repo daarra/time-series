@@ -1,0 +1,7 @@
+pandas==2.2.3
+numpy==2.2.6
+matplotlib==3.10.3
+openpyxl==3.1.5
+statsmodels==0.15.0
+catboost==1.2.8
+jupyter>=1.0
