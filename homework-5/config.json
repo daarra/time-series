@@ -1,0 +1,10 @@
+{
+  "homework4_dir": "../homework-4",
+  "moving_average_windows": [7, 21],
+  "learning_rate": 0.003,
+  "batch_size": 256,
+  "max_epochs": 60,
+  "patience": 8,
+  "grad_clip": 1.0,
+  "threads": 2
+}
